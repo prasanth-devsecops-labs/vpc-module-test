@@ -1,9 +1,9 @@
 variable "project_name" {
   default = "roboshop"
-  type = string
+  type    = string
 }
 
 variable "env" {
   default = "dev"
-  type = string
+  type    = string
 }
